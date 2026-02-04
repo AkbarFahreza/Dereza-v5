@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-main: #faebff;
+  --color-secondary: #3b393c;
+  --color-secondary-dark: #323133;
+  --color-accent: #bf00ff;
+  --font-roboto: var(--font-roboto);
+  --font-bebas: var(--font-bebas);
+}
+
+body {
+  background: #fdf7ff;
+  color: var(--color-secondary);
+  font-family: var(--font-roboto);
+}
+
+#section {
+  @apply min-h-[85vh] lg:min-h-197.5;
+}

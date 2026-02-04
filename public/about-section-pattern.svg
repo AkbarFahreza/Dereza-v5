@@ -1,0 +1,29 @@
+<svg width="200" height="134" viewBox="0 0 200 134" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect y="66.6665" width="66.6667" height="66.6667" fill="#3B393C"/>
+<rect x="0.148148" y="66.8147" width="66.3704" height="66.3704" stroke="#FF67F0" stroke-opacity="0.3" stroke-width="0.296296"/>
+<rect x="66.6665" y="66.6665" width="66.6667" height="66.6667" fill="#4C484D"/>
+<rect x="66.8147" y="66.8147" width="66.3704" height="66.3704" stroke="#FF67F0" stroke-opacity="0.3" stroke-width="0.296296"/>
+<rect x="133.333" width="66.6667" height="66.6667" fill="#4C484D"/>
+<rect x="133.482" y="0.148148" width="66.3704" height="66.3704" stroke="#FF67F0" stroke-opacity="0.3" stroke-width="0.296296"/>
+<g clip-path="url(#clip0_1192_162)">
+<rect x="96.981" y="99.2612" width="95.9613" height="2.56297" transform="rotate(-45 96.981 99.2612)" fill="#3B393C"/>
+<rect x="102.72" y="105" width="95.9613" height="2.56297" transform="rotate(-45 102.72 105)" fill="#3B393C"/>
+<rect x="108.459" y="110.739" width="95.9613" height="2.56297" transform="rotate(-45 108.459 110.739)" fill="#3B393C"/>
+<rect x="114.198" y="116.478" width="95.9613" height="2.56297" transform="rotate(-45 114.198 116.478)" fill="#3B393C"/>
+<rect x="119.937" y="122.217" width="95.9613" height="2.56297" transform="rotate(-45 119.937 122.217)" fill="#3B393C"/>
+<rect x="125.676" y="127.956" width="95.9613" height="2.56297" transform="rotate(-45 125.676 127.956)" fill="#3B393C"/>
+<rect x="131.415" y="133.695" width="95.9613" height="2.56297" transform="rotate(-45 131.415 133.695)" fill="#3B393C"/>
+<rect x="137.154" y="139.434" width="95.9613" height="2.56297" transform="rotate(-45 137.154 139.434)" fill="#3B393C"/>
+<rect x="142.893" y="145.173" width="95.9613" height="2.56297" transform="rotate(-45 142.893 145.173)" fill="#3B393C"/>
+<rect x="148.631" y="150.912" width="95.9613" height="2.56297" transform="rotate(-45 148.631 150.912)" fill="#3B393C"/>
+<rect x="154.371" y="156.65" width="95.9613" height="2.56297" transform="rotate(-45 154.371 156.65)" fill="#3B393C"/>
+<rect x="160.109" y="162.39" width="95.9613" height="2.56297" transform="rotate(-45 160.109 162.39)" fill="#3B393C"/>
+<rect x="165.848" y="168.128" width="95.9613" height="2.56297" transform="rotate(-45 165.848 168.128)" fill="#3B393C"/>
+</g>
+<rect x="133.482" y="66.8147" width="66.3704" height="66.3704" stroke="#FF67F0" stroke-opacity="0.3" stroke-width="0.296296"/>
+<defs>
+<clipPath id="clip0_1192_162">
+<rect x="133.333" y="66.6665" width="66.6667" height="66.6667" fill="white"/>
+</clipPath>
+</defs>
+</svg>
