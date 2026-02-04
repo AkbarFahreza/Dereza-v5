@@ -33,7 +33,7 @@ export default function Navbar() {
 
   return (
     <div
-      className={`w-full px-6 fixed top-6 left-1/2 -translate-x-1/2 max-w-360 z-50`}
+      className={`w-full px-6 fixed top-6 left-1/2 -translate-x-1/2 max-w-360 z-999999`}
     >
       <div
         className={`flex justify-between relative items-center w-full transition-all  duration-200  ${

@@ -7,7 +7,7 @@ function AboutSection() {
       id="about-section"
       className="relative before:content=[''] before:w-screen before:-z-50 lg:py-20 pt-10 pb-40 before:h-full before:bg-secondary-dark  before:top-1/2 before:left-1/2 overflow-visible before:absolute before:-translate-1/2 w-full mt-24 bg-secondary-dark  lg:min-h-197.5"
     >
-      <div className="lg:max-w-1/2 z-50 flex flex-col lg:mt-6">
+      <div className="lg:max-w-1/2 z-1 flex flex-col lg:mt-6">
         <h3 className="tracking-widest text-main text-xl lg:text-4xl">
           // About me
         </h3>

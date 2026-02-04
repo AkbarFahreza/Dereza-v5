@@ -1,9 +1,13 @@
 import Navbar from "@/components/navbar";
+import PortfolioList from "@/components/portfolio-list";
 import AboutSection from "@/components/sections/about-section";
 import HeroSection from "@/components/sections/hero-section";
+import { PortfolioProvider } from "@/context/PortfolioContext";
 import Image from "next/image";
+import { getInitialData } from "@/lib/supabase-queries";
 
-export default function Home() {
+export default async function Home() {
+  const data = await getInitialData();
   return (
     <div
       id="main"
@@ -27,6 +31,9 @@ export default function Home() {
         <Navbar />
         <HeroSection />
         <AboutSection />
+        <PortfolioProvider value={data}>
+          <PortfolioList />
+        </PortfolioProvider>
       </main>
     </div>
   );
